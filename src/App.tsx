@@ -120,7 +120,7 @@ const Hero = () => {
               <span className="text-zinc-500 italic">Tripathi</span>
             </h1>
             <p className="text-lg text-zinc-400 max-w-md mb-8 leading-relaxed">
-              B.Tech CSE graduate specialized in Machine Learning, NLP, and RAG. Turning complex data into intelligent solutions.
+              B.Tech CSE graduate specialized in Machine Learning, NLP and RAG. Turning complex data into intelligent solutions.
             </p>
             <div className="flex flex-wrap gap-4">
               <a href="#projects" className="bg-white text-black px-8 py-4 rounded-full font-semibold hover:bg-zinc-200 transition-all flex items-center gap-2">
